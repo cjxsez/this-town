@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.row { position: absolute; left: 75px; right: 75px; top: 250px; bottom: 90px; display: flex; gap: 56px; }
+.member { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+.member .pic { height: 520px; display: flex; align-items: flex-end; justify-content: center; border-bottom: 6px solid var(--ink); position: relative; }
+.member .pic img { width: 420px; height: 420px; display: block; }
+.member .pic .line { position: absolute; top: 22px; left: 22px; background: #fff; border: 4px solid var(--ink); border-radius: 12px;
+  font-family: Bungee; font-size: 20px; padding: 6px 12px 4px; }
+.member .pic .line b { display: inline-block; width: 16px; height: 16px; border-radius: 50%; margin-right: 8px; vertical-align: 0; }
+.member .info { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 30px; }
+.member .first { font-family: Bungee; font-size: 60px; line-height: 1.05; }
+.member .last { font-size: 48px; font-weight: 700; margin-top: 4px; }
+.g { background: #9fdcb6 } .r { background: #f4a6b8 } .o { background: #ffc98a } .b { background: #9dc1f2 }
+.foot { position: absolute; left: 77px; bottom: 30px; font-size: 30px; font-weight: 700; color: #555; }
+</style></head><body>
+<div class="bar"><i></i><i></i><i></i><i></i></div>
+<h1>MEET THE TEAM</h1>
+<div class="sub">Four riders, one weekend, 250+ commits. Built at BostonHacks 2026.</div>
+<div class="row">
+  <div class="card member"><div class="pic g"><span class="line"><b style="background:var(--green)"></b>Green</span><img src="portrait-green.webp"></div>
+    <div class="info"><div class="first">YASMINE</div><div class="last">Bridaa</div></div></div>
+  <div class="card member"><div class="pic r"><span class="line"><b style="background:var(--red)"></b>Red</span><img src="portrait-pink.webp"></div>
+    <div class="info"><div class="first">JOSE</div><div class="last">Cruz</div></div></div>
+  <div class="card member"><div class="pic o"><span class="line"><b style="background:var(--orange)"></b>Orange</span><img src="portrait-orange.webp"></div>
+    <div class="info"><div class="first">KENNY</div><div class="last">Ma</div></div></div>
+  <div class="card member"><div class="pic b"><span class="line"><b style="background:var(--blue)"></b>Blue</span><img src="portrait-blue.webp"></div>
+    <div class="info"><div class="first">ANDRES</div><div class="last">Lopez</div></div></div>
+</div>
+</body></html>

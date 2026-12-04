@@ -1,0 +1,17 @@
+@font-face { font-family: Bungee; src: url(bungee.woff2); }
+@font-face { font-family: Gaegu; src: url(gaegu400.woff2); font-weight: 400; }
+@font-face { font-family: Gaegu; src: url(gaegu700.woff2); font-weight: 700; }
+:root { --ink:#222; --cream:#fbf6ea; --shadow:#ddd5c4; --teal:#7fd3c8; --teal2:#5ba7a7;
+  --green:#00843d; --red:#da291c; --orange:#ed8b00; --blue:#003da5; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { background: var(--cream); color: var(--ink); font-family: Gaegu, cursive; position: relative; }
+.bar { position: absolute; top: 0; left: 0; right: 0; height: 18px; display: flex; }
+.bar i { flex: 1; } .bar i:nth-child(1){background:var(--green)} .bar i:nth-child(2){background:var(--red)}
+.bar i:nth-child(3){background:var(--orange)} .bar i:nth-child(4){background:var(--blue)}
+h1 { font-family: Bungee; font-weight: 400; font-size: 66px; line-height: 1; letter-spacing: 1px; position: absolute; left: 75px; top: 66px; }
+.sub { position: absolute; left: 77px; top: 150px; font-size: 34px; font-weight: 700; letter-spacing: .5px; }
+.card { background: #fff; border: 6px solid var(--ink); border-radius: 28px; box-shadow: 14px 14px 0 var(--shadow); }
+.tile { display: inline-flex; align-items: center; justify-content: center; background: #fff; border: 7px solid var(--ink);
+  border-radius: 20px; box-shadow: 9px 9px 0 var(--ink); font-family: Bungee; color: var(--ink); }
+.tile.t { background: var(--green); color: #fff; border-radius: 50%; }
